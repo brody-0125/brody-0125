@@ -7,7 +7,7 @@ Linkedin : https://www.linkedin.com/in/seokhyeon-kim-6674501b2 <br/>
 <br/>
 
 ## Career 
-- 2026.06 ~ now.     Backend Engineer, Operation Platform Team @42dot. 
+- 2026.06 ~ now.     Backend Engineer, Data Flywheel Systems Team @42dot. 
 - 2024.10 ~ 2026.05. Product Engineer, Product Team @Bolta. 
 - 2023.05 ~ 2024.09. Backend Engineer, Seller & Partner System Team @Kakaostyle. 
 - 2021.07 ~ 2023.05. Backend Engineer, A2 Development Team @EstSoft. 
