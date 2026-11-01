@@ -1,6 +1,4 @@
-<img width="733" height="633" alt="KakaoTalk_20260921_005956360" src="https://github.com/user-attachments/assets/01220f03-2cfa-46aa-8148-b4bfa72d825d" />
-
-## 👻 SeokHyeon Kim // Lob | Brody
+## 👻 SeokHyeon Kim // Brody
 
 Linkedin : https://www.linkedin.com/in/seokhyeon-kim-6674501b2 <br/>
 
