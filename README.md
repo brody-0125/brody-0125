@@ -7,7 +7,7 @@ Linkedin : https://www.linkedin.com/in/seokhyeon-kim-6674501b2 <br/>
 ## Volunteering
 - 2024.01 ~ now.      Community Organizer, @Korea Spring User Group (KSUG). 
 - 2026.02 ~ now.      Ordinary Member, @FOSS for All. 
-- 2026.03 ~ 2026. 06. Craw - 2026 Spring, @Staircrusher Club
+- 2026.03 ~ 2026. 06. crew - 2026 Spring, @Staircrusher Club
 - etc..
 
 <br/>
