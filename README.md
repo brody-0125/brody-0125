@@ -1,7 +1,5 @@
 ## 👻 SeokHyeon Kim // Brody
 
-Linkedin : https://www.linkedin.com/in/seokhyeon-kim-6674501b2 <br/>
-
 <br/>
 
 ## Volunteering
